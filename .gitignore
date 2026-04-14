@@ -1,0 +1,51 @@
+# ======================
+# Maven
+# ======================
+target/
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# Allure
+allure-results/
+.allure/
+allure-report/
+
+# ======================
+# IntelliJ IDEA
+# ======================
+.idea/
+*.iml
+
+# ======================
+# Eclipse / NetBeans
+# ======================
+.classpath
+.project
+.settings/
+nbproject/
+nbbuild/
+dist/
+nbdist/
+*.iws
+*.ipr
+
+# ======================
+# VS Code
+# ======================
+.vscode/
+
+# ======================
+# Logs
+# ======================
+*.log
+
+# ======================
+# OS files
+# ======================
+.DS_Store
+Thumbs.db
+
+# ======================
+# Kotlin (если вдруг есть)
+# ======================
+.kotlin/
